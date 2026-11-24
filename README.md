@@ -1,13 +1,13 @@
 # KCMS Application
 
-Project skeleton of a web application on **KCMS** — a hybrid of an application framework and a CMS running on top of Laravel.
+Project skeleton of a web application on **KCMS** — a hybrid of an application framework and a CMS running on top of Laravel 12.
 Create a new project from it with Composer; the KCMS layer itself comes as the `kcms/package` dependency.
 
 What KCMS is and what its modules give: see the package README, `vendor/kcms/package/README.md` (after installation).
 
 ## Requirements
 
-- PHP 8.1+ with `ext-intl`, `ext-pdo_mysql`, `ext-xml`
+- PHP 8.2+ with `ext-intl`, `ext-pdo_mysql`, `ext-xml`
 - Composer 2
 - MySQL 5.7+ / 8.x
 - Access to the corporate Git server `bitbucket.ideus.biz`.
@@ -145,7 +145,7 @@ The project is pinned to a release of the KCMS package: `reference` of the `kcms
 in `composer.json` (section `repositories`):
 
 ```json
-"reference": "v5.5.2026.1106"
+"reference": "v5.5.2026.1124"
 ```
 
 To update:
